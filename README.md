@@ -53,7 +53,7 @@ I design and ship AI-powered applications, cloud infrastructure, and intelligent
 
 ## 🚀 Featured projects
 
-### 🧠 [AI Scheduling Intelligence System](https://github.com/pareen-harsora/SCHEDULER-PROTOTYPE)
+### 🧠 [AI Scheduling Intelligence System](https://github.com/pareen-harsora/ai-scheduling-engine)
 > Production AI platform for 100+ unionized employees
 
 Built a full-stack scheduling engine that enforces 7 Collective Bargaining Agreement articles in code. Integrated the **Claude API** to generate plain-English compliance reports scored 0–100 with grievance risk assessment. Auto-detects 288+ violations and reduced schedule generation from **2–3 hours → under 60 seconds**.
@@ -80,7 +80,7 @@ AI-driven DevOps platform that automates infrastructure monitoring, alerting, an
 
 ---
 
-### 📊 [Retail Location Predictor](https://github.com/pareen-harsora/Predictive-Analytics-for-optimal-cannabis-store-location)
+### 📊 [Retail Location Predictor](https://github.com/pareen-harsora/retail-location-predictor)
 > ML model for optimal store location selection in Ontario
 
 Machine learning model analysing demographic and economic data to recommend high-revenue retail expansion locations. Built with scikit-learn and visualised in Tableau.
